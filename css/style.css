@@ -2922,3 +2922,30 @@ h2 {
 @media (max-width: 1099px) {
   .js-pending #menu-toggle[hidden] { display: flex !important; visibility: hidden; }
 }
+
+/* A restrained editorial presentation with comfortable reading sizes. */
+.hero { background-image: none; }
+.hero-grid { gap: 36px; }
+.hero-role { font-size: clamp(1.35rem, 2vw, 1.65rem); font-weight: 600; }
+.hero-specialties { font-size: .9rem; font-weight: 550; line-height: 1.6; }
+.hero-intro { max-width: 35rem; font-size: 1rem; line-height: 1.75; }
+.hero-secondary-links { font-size: .8rem; gap: 12px; }
+.button { border-radius: 5px; font-size: .875rem; gap: 12px; padding-inline: 24px; }
+.availability, .time-label, .institution, .resume-entry .resume-date { font-size: .8rem; }
+.current-affiliation small { font-size: .75rem; }
+.eyebrow { font-size: .75rem; letter-spacing: .08em; }
+.domain-label, .tags > span { font-size: .75rem; }
+.experience-content, .research-card, .project-card, .knowledge-card { border-radius: 5px; }
+.experience-content { padding: 32px 36px; }
+.experience-content > p:not(.institution), .responsibility-list { font-size: .95rem; }
+.experience-content > p.institution-affiliation { font-size: .875rem; }
+.research-card { background: transparent; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 28px 20px 28px 0; }
+.research-card:hover { box-shadow: none; }
+.research-card > p, .knowledge-card p { font-size: .95rem; }
+.page-hero { background: var(--bg); }
+.scope-note { border-radius: 0; }
+@media (max-width: 649px) {
+  .hero-grid { gap: 18px; }
+  .hero-intro { font-size: 1rem; }
+  .experience-content { padding: 24px; }
+}
